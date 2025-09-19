@@ -1,0 +1,36 @@
+2 git init
+   3 git status
+   4 git track
+   5 git status
+   6 git commit -m "added testingfile"
+   7 git status
+
+   8 git status
+   9 git remote -v
+  10 git remote add origin https://github.com/Gagandeepsingh13/Github-Workshop.git   
+  11 git branch -M main
+  12 git status
+  13 git remote -v
+  14 git push -m master
+  15 git push origin master
+  16 git status
+  17 git push origin main
+  18 git remote set -url
+  19 git remote -v
+  
+ 
+  22 git status
+  23 git remote -v
+  
+  27 git status
+  28 git push main origin
+  29 git add ....
+  30 git commit -m "Initial commit"...
+  31 git push origin main...
+  32 git config --global user.email "gagandeepsingh12124@gmail.com"...
+  33 git commit -m
+  34 git push main origin
+  35 git push origin main
+  36 git add ....
+  37 git commit -m "Initial commit"...
+  38 git push origin main
